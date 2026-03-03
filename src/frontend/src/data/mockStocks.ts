@@ -1,0 +1,163 @@
+export type StockQuote = {
+  ticker: string;
+  name: string;
+  price: number;
+  change: number;
+  changePct: number;
+  volume: string;
+  marketCap: string;
+  sector: string;
+  high52: number;
+  low52: number;
+};
+
+export const STOCKS: StockQuote[] = [
+  {
+    ticker: "AAPL",
+    name: "Apple Inc.",
+    price: 189.3,
+    change: 2.45,
+    changePct: 1.31,
+    volume: "54.2M",
+    marketCap: "$2.94T",
+    sector: "Technology",
+    high52: 199.62,
+    low52: 164.08,
+  },
+  {
+    ticker: "MSFT",
+    name: "Microsoft Corp.",
+    price: 415.2,
+    change: -1.8,
+    changePct: -0.43,
+    volume: "21.1M",
+    marketCap: "$3.08T",
+    sector: "Technology",
+    high52: 468.35,
+    low52: 374.52,
+  },
+  {
+    ticker: "GOOGL",
+    name: "Alphabet Inc.",
+    price: 172.15,
+    change: 3.2,
+    changePct: 1.89,
+    volume: "22.3M",
+    marketCap: "$2.13T",
+    sector: "Technology",
+    high52: 193.31,
+    low52: 130.67,
+  },
+  {
+    ticker: "AMZN",
+    name: "Amazon.com Inc.",
+    price: 198.75,
+    change: 4.1,
+    changePct: 2.11,
+    volume: "38.8M",
+    marketCap: "$2.10T",
+    sector: "Consumer Discretionary",
+    high52: 242.52,
+    low52: 151.61,
+  },
+  {
+    ticker: "NVDA",
+    name: "NVIDIA Corp.",
+    price: 875.4,
+    change: 22.3,
+    changePct: 2.62,
+    volume: "42.6M",
+    marketCap: "$2.15T",
+    sector: "Technology",
+    high52: 974.0,
+    low52: 462.85,
+  },
+  {
+    ticker: "META",
+    name: "Meta Platforms",
+    price: 523.6,
+    change: -8.2,
+    changePct: -1.54,
+    volume: "18.9M",
+    marketCap: "$1.34T",
+    sector: "Technology",
+    high52: 589.41,
+    low52: 414.5,
+  },
+  {
+    ticker: "TSLA",
+    name: "Tesla Inc.",
+    price: 248.5,
+    change: 5.8,
+    changePct: 2.39,
+    volume: "89.3M",
+    marketCap: "$791B",
+    sector: "Consumer Discretionary",
+    high52: 278.98,
+    low52: 138.8,
+  },
+  {
+    ticker: "BRK.B",
+    name: "Berkshire Hathaway",
+    price: 408.9,
+    change: 1.2,
+    changePct: 0.29,
+    volume: "3.1M",
+    marketCap: "$896B",
+    sector: "Financials",
+    high52: 461.84,
+    low52: 354.05,
+  },
+  {
+    ticker: "JPM",
+    name: "JPMorgan Chase",
+    price: 205.4,
+    change: -2.1,
+    changePct: -1.01,
+    volume: "11.2M",
+    marketCap: "$591B",
+    sector: "Financials",
+    high52: 230.13,
+    low52: 172.96,
+  },
+  {
+    ticker: "JNJ",
+    name: "Johnson & Johnson",
+    price: 147.8,
+    change: 0.9,
+    changePct: 0.61,
+    volume: "8.4M",
+    marketCap: "$355B",
+    sector: "Healthcare",
+    high52: 168.96,
+    low52: 143.13,
+  },
+  {
+    ticker: "V",
+    name: "Visa Inc.",
+    price: 278.2,
+    change: 1.65,
+    changePct: 0.6,
+    volume: "6.9M",
+    marketCap: "$565B",
+    sector: "Financials",
+    high52: 290.96,
+    low52: 252.74,
+  },
+  {
+    ticker: "PG",
+    name: "Procter & Gamble",
+    price: 168.45,
+    change: -0.3,
+    changePct: -0.18,
+    volume: "5.8M",
+    marketCap: "$396B",
+    sector: "Consumer Staples",
+    high52: 174.73,
+    low52: 152.0,
+  },
+];
+
+export function getStock(ticker: string): StockQuote | undefined {
+  return STOCKS.find((s) => s.ticker === ticker);
+}
